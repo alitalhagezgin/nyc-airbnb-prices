@@ -154,6 +154,8 @@ def main():
         "n_listings": int(len(df)),
         "price_cutoffs": {"min": config.MIN_PRICE, "max": float(df.price.max())},
         "price_quantiles": [round(float(q)) for q in df.price.quantile([0.2, 0.4, 0.6, 0.8])],
+        # SHAP base value (average log price) back-transformed: the "typical listing" effects start from
+        "baseline_price": round(float(np.expm1(pred.base_value.mean()))),
         "metrics": {
             "lightgbm_spatial_cv": lgbm["spatial_cv"],
             "lightgbm_random_cv": lgbm["random_cv"],
