@@ -1,0 +1,220 @@
+{
+  "n_listings": 19210,
+  "n_features": 35,
+  "cv_folds": 5,
+  "models": {
+    "ridge": {
+      "spatial_cv": {
+        "r2_log": 0.7130007076212894,
+        "mae_usd": 95.05420610227887
+      },
+      "random_cv": {
+        "r2_log": 0.7511968544599759,
+        "mae_usd": 87.38730507590667
+      }
+    },
+    "lightgbm": {
+      "spatial_cv": {
+        "r2_log": 0.7326740079007408,
+        "mae_usd": 94.39907654536339
+      },
+      "random_cv": {
+        "r2_log": 0.8336285638655287,
+        "mae_usd": 69.21777295183497
+      }
+    }
+  },
+  "lightgbm_params": {
+    "n_estimators": 1000,
+    "learning_rate": 0.03,
+    "num_leaves": 63,
+    "min_child_samples": 20,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "random_state": 42,
+    "verbose": -1
+  },
+  "oof_random_cv": {
+    "r2_log": 0.8336285638655287,
+    "mae_usd": 69.21777295183497
+  },
+  "feature_importance": [
+    {
+      "feature": "minimum_nights",
+      "label": "Minimum nights",
+      "mean_abs_shap": 0.2576
+    },
+    {
+      "feature": "property_type",
+      "label": "Property type",
+      "mean_abs_shap": 0.1454
+    },
+    {
+      "feature": "neighbourhood",
+      "label": "Neighbourhood",
+      "mean_abs_shap": 0.1392
+    },
+    {
+      "feature": "is_shared_bath",
+      "label": "Shared bathroom",
+      "mean_abs_shap": 0.1168
+    },
+    {
+      "feature": "accommodates",
+      "label": "Guests accommodated",
+      "mean_abs_shap": 0.0941
+    },
+    {
+      "feature": "dist_times_square_km",
+      "label": "Distance to Times Square",
+      "mean_abs_shap": 0.0838
+    },
+    {
+      "feature": "bedrooms",
+      "label": "Bedrooms",
+      "mean_abs_shap": 0.0643
+    },
+    {
+      "feature": "host_listings_count",
+      "label": "Host's listing count",
+      "mean_abs_shap": 0.0541
+    },
+    {
+      "feature": "bathrooms",
+      "label": "Bathrooms",
+      "mean_abs_shap": 0.0498
+    },
+    {
+      "feature": "longitude",
+      "label": "Longitude",
+      "mean_abs_shap": 0.048
+    },
+    {
+      "feature": "is_30plus_min_nights",
+      "label": "30+ night minimum stay",
+      "mean_abs_shap": 0.0454
+    },
+    {
+      "feature": "reviews_per_month",
+      "label": "Reviews per month",
+      "mean_abs_shap": 0.0391
+    },
+    {
+      "feature": "amenity_count",
+      "label": "Number of amenities",
+      "mean_abs_shap": 0.0376
+    },
+    {
+      "feature": "review_scores_rating",
+      "label": "Review rating",
+      "mean_abs_shap": 0.028
+    },
+    {
+      "feature": "has_washer",
+      "label": "Washer",
+      "mean_abs_shap": 0.022
+    },
+    {
+      "feature": "beds",
+      "label": "Beds",
+      "mean_abs_shap": 0.0201
+    },
+    {
+      "feature": "host_tenure_years",
+      "label": "Host tenure (years)",
+      "mean_abs_shap": 0.0187
+    },
+    {
+      "feature": "host_is_superhost",
+      "label": "Superhost",
+      "mean_abs_shap": 0.0152
+    },
+    {
+      "feature": "has_gym",
+      "label": "Gym",
+      "mean_abs_shap": 0.015
+    },
+    {
+      "feature": "number_of_reviews",
+      "label": "Number of reviews",
+      "mean_abs_shap": 0.0147
+    },
+    {
+      "feature": "room_type",
+      "label": "Room type",
+      "mean_abs_shap": 0.0138
+    },
+    {
+      "feature": "dist_nearest_subway_km",
+      "label": "Distance to nearest subway",
+      "mean_abs_shap": 0.0123
+    },
+    {
+      "feature": "has_air_conditioning",
+      "label": "Air conditioning",
+      "mean_abs_shap": 0.0119
+    },
+    {
+      "feature": "review_scores_location",
+      "label": "Location rating",
+      "mean_abs_shap": 0.0117
+    },
+    {
+      "feature": "latitude",
+      "label": "Latitude",
+      "mean_abs_shap": 0.0105
+    },
+    {
+      "feature": "has_free_parking",
+      "label": "Free parking",
+      "mean_abs_shap": 0.009
+    },
+    {
+      "feature": "has_self_checkin",
+      "label": "Self check-in",
+      "mean_abs_shap": 0.0052
+    },
+    {
+      "feature": "has_elevator",
+      "label": "Elevator",
+      "mean_abs_shap": 0.0043
+    },
+    {
+      "feature": "has_dryer",
+      "label": "Dryer",
+      "mean_abs_shap": 0.0041
+    },
+    {
+      "feature": "has_pool",
+      "label": "Pool",
+      "mean_abs_shap": 0.0039
+    },
+    {
+      "feature": "has_workspace",
+      "label": "Dedicated workspace",
+      "mean_abs_shap": 0.0036
+    },
+    {
+      "feature": "has_hot_tub",
+      "label": "Hot tub",
+      "mean_abs_shap": 0.0032
+    },
+    {
+      "feature": "neighbourhood_group",
+      "label": "Borough",
+      "mean_abs_shap": 0.0026
+    },
+    {
+      "feature": "has_doorman",
+      "label": "Doorman",
+      "mean_abs_shap": 0.0015
+    },
+    {
+      "feature": "has_reviews",
+      "label": "Has reviews",
+      "mean_abs_shap": 0.0
+    }
+  ]
+}

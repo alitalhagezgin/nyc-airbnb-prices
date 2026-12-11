@@ -48,6 +48,45 @@ META = ["id", "name", "price"]
 
 RARE_PROPERTY_SHARE = 0.01  # property types below 1% of listings -> "Other"
 
+# Human-readable labels for charts and the web app
+FEATURE_LABELS = {
+    "neighbourhood_group": "Borough",
+    "neighbourhood": "Neighbourhood",
+    "room_type": "Room type",
+    "property_type": "Property type",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "dist_times_square_km": "Distance to Times Square",
+    "dist_nearest_subway_km": "Distance to nearest subway",
+    "accommodates": "Guests accommodated",
+    "bedrooms": "Bedrooms",
+    "beds": "Beds",
+    "bathrooms": "Bathrooms",
+    "is_shared_bath": "Shared bathroom",
+    "amenity_count": "Number of amenities",
+    "has_air_conditioning": "Air conditioning",
+    "has_washer": "Washer",
+    "has_dryer": "Dryer",
+    "has_workspace": "Dedicated workspace",
+    "has_free_parking": "Free parking",
+    "has_gym": "Gym",
+    "has_pool": "Pool",
+    "has_hot_tub": "Hot tub",
+    "has_elevator": "Elevator",
+    "has_doorman": "Doorman",
+    "has_self_checkin": "Self check-in",
+    "host_is_superhost": "Superhost",
+    "host_listings_count": "Host's listing count",
+    "host_tenure_years": "Host tenure (years)",
+    "number_of_reviews": "Number of reviews",
+    "reviews_per_month": "Reviews per month",
+    "review_scores_rating": "Review rating",
+    "review_scores_location": "Location rating",
+    "has_reviews": "Has reviews",
+    "minimum_nights": "Minimum nights",
+    "is_30plus_min_nights": "30+ night minimum stay",
+}
+
 
 def haversine_km(lat1, lon1, lat2, lon2):
     lat1, lon1, lat2, lon2 = map(np.radians, (lat1, lon1, lat2, lon2))
