@@ -1,0 +1,142 @@
+{
+  "snapshot_date": "2026-09-14",
+  "n_listings": 19210,
+  "price_cutoffs": {
+    "min": 20.0,
+    "max": 2000.0
+  },
+  "price_quantiles": [
+    88,
+    149,
+    223,
+    392
+  ],
+  "metrics": {
+    "lightgbm_spatial_cv": {
+      "r2_log": 0.7326740079007408,
+      "mae_usd": 94.39907654536339
+    },
+    "lightgbm_random_cv": {
+      "r2_log": 0.8336285638655287,
+      "mae_usd": 69.21777295183497
+    },
+    "ridge_spatial_cv": {
+      "r2_log": 0.7130007076212894,
+      "mae_usd": 95.05420610227887
+    },
+    "ridge_random_cv": {
+      "r2_log": 0.7511968544599759,
+      "mae_usd": 87.38730507590667
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "minimum_nights",
+      "label": "Minimum nights",
+      "mean_abs_shap": 0.2576
+    },
+    {
+      "feature": "property_type",
+      "label": "Property type",
+      "mean_abs_shap": 0.1454
+    },
+    {
+      "feature": "neighbourhood",
+      "label": "Neighbourhood",
+      "mean_abs_shap": 0.1392
+    },
+    {
+      "feature": "is_shared_bath",
+      "label": "Shared bathroom",
+      "mean_abs_shap": 0.1168
+    },
+    {
+      "feature": "accommodates",
+      "label": "Guests accommodated",
+      "mean_abs_shap": 0.0941
+    },
+    {
+      "feature": "dist_times_square_km",
+      "label": "Distance to Times Square",
+      "mean_abs_shap": 0.0838
+    },
+    {
+      "feature": "bedrooms",
+      "label": "Bedrooms",
+      "mean_abs_shap": 0.0643
+    },
+    {
+      "feature": "host_listings_count",
+      "label": "Host's listing count",
+      "mean_abs_shap": 0.0541
+    },
+    {
+      "feature": "bathrooms",
+      "label": "Bathrooms",
+      "mean_abs_shap": 0.0498
+    },
+    {
+      "feature": "longitude",
+      "label": "Longitude",
+      "mean_abs_shap": 0.048
+    },
+    {
+      "feature": "is_30plus_min_nights",
+      "label": "30+ night minimum stay",
+      "mean_abs_shap": 0.0454
+    },
+    {
+      "feature": "reviews_per_month",
+      "label": "Reviews per month",
+      "mean_abs_shap": 0.0391
+    },
+    {
+      "feature": "amenity_count",
+      "label": "Number of amenities",
+      "mean_abs_shap": 0.0376
+    },
+    {
+      "feature": "review_scores_rating",
+      "label": "Review rating",
+      "mean_abs_shap": 0.028
+    },
+    {
+      "feature": "has_washer",
+      "label": "Washer",
+      "mean_abs_shap": 0.022
+    }
+  ],
+  "borough_medians": [
+    {
+      "borough": "Manhattan",
+      "median_price": 258,
+      "listing_count": 8590
+    },
+    {
+      "borough": "Brooklyn",
+      "median_price": 156,
+      "listing_count": 6340
+    },
+    {
+      "borough": "Queens",
+      "median_price": 125,
+      "listing_count": 3231
+    },
+    {
+      "borough": "Bronx",
+      "median_price": 107,
+      "listing_count": 763
+    },
+    {
+      "borough": "Staten Island",
+      "median_price": 106,
+      "listing_count": 286
+    }
+  ],
+  "insights": [
+    "Manhattan's median listing costs $258/night, 2.4x the Bronx ($107).",
+    "74% of listings now require 30+ night stays (Local Law 18). Entire homes that still allow shorter stays are priced 2.2x higher, making 'Minimum nights' the model's top feature.",
+    "Listings within 2 km of Times Square have a median price of $369, vs $124 for those 10+ km away.",
+    "A shared bathroom lowers the expected price by about 19% (median SHAP effect), holding everything else equal."
+  ]
+}
