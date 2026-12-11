@@ -2,8 +2,10 @@
 
 **An interactive map of 19,210 New York City Airbnb listings, with a model that predicts each nightly price and explains *why* using SHAP.**
 
-**Live demo:** https://alitalhagezgin.github.io/nyc-airbnb-prices/
+**[Open the live demo →](https://alitalhagezgin.github.io/nyc-airbnb-prices/)** It runs in the browser, with nothing to install.
 
+[![Live demo](https://img.shields.io/badge/demo-live-2370cd?logo=githubpages&logoColor=white)](https://alitalhagezgin.github.io/nyc-airbnb-prices/)
+[![Deploy](https://github.com/alitalhagezgin/nyc-airbnb-prices/actions/workflows/deploy.yml/badge.svg)](https://github.com/alitalhagezgin/nyc-airbnb-prices/actions/workflows/deploy.yml)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-02569B)
@@ -12,7 +14,7 @@
 ![MapLibre](https://img.shields.io/badge/MapLibre_GL-396CB2?logo=maplibre&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
-![Interactive map: a West Village listing priced 31% above what the model expects, with its top three price factors](docs/img/app_listing.jpg)
+[![Interactive map: a West Village listing priced 31% above what the model expects, with its top three price factors](docs/img/app_listing.jpg)](https://alitalhagezgin.github.io/nyc-airbnb-prices/)
 
 Click any listing to see its actual price, the price the model expects, and the three factors that push it up or down the most. Switch to the neighbourhood view for median prices (total or per guest), and open **What drives price?** for the global picture.
 
